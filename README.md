@@ -5,7 +5,7 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on Nothing At the moment
+## -🔭 I’m currently working on Nothing At the moment
 - 🌱 I’m currently learning the basics of github
 - 📫 How to reach me: Molallen5@gmail.com
 - 😄 Pronouns: He/him
